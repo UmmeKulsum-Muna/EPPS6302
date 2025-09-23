@@ -1,0 +1,32 @@
+project:
+  type: website
+
+website:
+  navbar:
+    left:
+      - href: index.qmd
+      - text: Assignments
+        menu: 
+          - href: assignment1.qmd
+          - href: assignment2.qmd
+          - href: assignment3.qmd
+      - text: Prepare for Class
+      - text: Final Project
+      - about.qmd
+    right: 
+      - icon: github
+        href: https://github.com/UmmeKulsum-Muna
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/umme-kulsum-580242124/k
+      - text: Email
+        href: mailto:umme.kulsum@utdallas.edu
+      - text: CV 
+        href: UmmeKulsum.pdf
+
+format:
+  html:
+    theme: cyborg
+    css: styles.css
+    toc: true
+
+editor: visual
